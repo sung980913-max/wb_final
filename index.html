@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="ko">
+
+<head>
+  <meta charset="UTF-8">
+  <title>MuniGrabby - 메인 화면</title>
+
+  <script src="https://ajax.aspnetcdn.com/ajax/jQuery/jquery-3.4.0.min.js"></script>
+
+  <link rel="stylesheet" href="css/style.css">
+
+  <script src="js/script.js"></script>
+</head>
+
+<body>
+  <header>
+    <div class="top-nav">
+      <a href="#">회원가입</a> | <a href="#">로그인</a> | <a href="#">주문조회</a> | <a href="#">최근본상품</a> | <a href="#">고객센터</a>
+    </div>
+    <div class="main-header">
+      <div class="menu-icon">☰</div>
+      <a href="index.html" target="_self"><div class="logo">MuniGrabby™</div></a>
+      <div class="header-icons">🔍 👤 🛍️</div>
+    </div>
+  </header>
+
+  <main>
+    <section class="main-slider">
+      <div class="slider-wrapper" id="slider-wrapper">
+        <div class="slide"><img src="img/slide1.png" alt="슬라이드 1"></div>
+        <div class="slide"><img src="img/slide2.png" alt="슬라이드 2"></div>
+        <div class="slide"><img src="img/slide3.png" alt="슬라이드 3"></div>
+      </div>
+      
+      <div class="slider-dots">
+        <span class="dot active"></span>
+        <span class="dot"></span>
+        <span class="dot"></span>
+      </div>
+    </section>
+
+    <section class="section-container">
+      <div class="section-title">
+        <h2>NEW! ARRIVALS</h2>
+        <p>무니그래비가 선택한 새로운 신상품</p>
+      </div>
+      <div class="product-grid" id="new-arrivals-grid"></div>
+    </section>
+
+    <section class="section-container" style="padding-top: 0;">
+      <div class="product-grid" id="vibe-grid"></div>
+    </section>
+
+    <div class="more-btn-container">
+      <button class="more-btn">상품 더보기(1/7)</button>
+    </div>
+    <section class="promo-section">
+      <div class="promo-container">
+        <div class="promo-arrow">〈</div>
+        <div class="promo-banner-img">
+          <img src="img/promo-banner.png" alt="Reels & ACC 프로모션">
+        </div>
+        <div class="promo-arrow">〉</div>
+      </div>
+    </section>
+
+    <section class="section-container" style="padding-top: 20px;">
+      <div class="section-title">
+        <h2>MD'S PICK</h2>
+        <p>마지막 한 끗, 감각을 더하는 추천 아이템</p>
+      </div>
+      <div class="product-grid" id="extra-grid"></div>
+      <div class="more-btn-container">
+        <button class="more-btn">상품 더보기(1/3)</button>
+      </div>
+    </section>
+  </main>
+  
+  <footer>
+    <div class="footer-container">
+      <div class="footer-left">
+        <div class="footer-logo">MuniGrabby™</div>
+        <ul class="footer-links">
+          <li><a href="#">Brands</a></li>
+          <li><a href="#">Terms & Conditions</a></li>
+          <li><a href="#">Privacy Policy</a></li>
+          <li><a href="#">Information</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-middle">
+        <h4>INFO.</h4>
+        <div class="info-grid">
+          <span>상호명 / 대표자명</span><span>무니그래비 / Jo Min</span>
+          <span>사업장 주소</span><span>06540 서울 서초구 사평대로53길 30 반포엠 3층 304호</span>
+          <span>사업자 등록번호</span><span>218-17-04283</span>
+          <span>통신판매업</span><span>2024-서울서초-2132호 <a href="#" class="biz-info-btn">사업자정보확인 ></a></span>
+          <span>개인정보보호책임자</span><span>Jo Min</span>
+        </div>
+        <p class="copyright">Copyright © munigrabby. All Rights Reserved. Hosting by Cafe24 Corp.</p>
+      </div>
+
+      <div class="footer-right">
+        <h4>CONTACT.</h4>
+        <p>평일 09:00 ~ 18:00</p>
+        <p>점심 12:00 ~ 13:00 (토, 일 공휴일 휴무)</p>
+        <p class="phone">02-6953-0301</p>
+        <button class="inquiry-btn">1:1 문의하기</button>
+
+        <h4 class="sns-title">SNS.</h4>
+        <div class="sns-icons">
+          <a href="#">📷</a>
+          <a href="#">💬</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <div class="floating-btns">
+    <button class="chat-btn">💬</button>
+    <button class="top-btn" id="top-btn">
+      <div class="arrow-up"></div>
+      <div class="arrow-up"></div>
+      <div class="arrow-up"></div>
+    </button>
+  </div>
+
+</body>
+</html>

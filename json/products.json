@@ -1,0 +1,170 @@
+[
+  {
+    "badge": "신상<br>RELEASE",
+    "badgeClass": "badge-blue",
+    "title": "Wide multi-color denim jeans - for Man",
+    "originalPrice": 52000,
+    "price": 43000,
+    "url": "img1.jpg"
+  },
+  {
+    "badge": null,
+    "badgeClass": "",
+    "title": "Alie Twist Knitwear Long Sleeve (Green) - for Women",
+    "originalPrice": 34000,
+    "price": 23000,
+    "url": "img2.jpg"
+  },
+  {
+    "badge": null,
+    "badgeClass": "",
+    "title": "Signal heart knitwear White (Free) - for Women",
+    "originalPrice": 28000,
+    "price": 21000,
+    "url": "img3.jpg"
+  },
+  {
+    "badge": "타임<br>특가",
+    "badgeClass": "badge-yellow",
+    "title": "Tornado knitwear (Free) - for Women",
+    "originalPrice": 57000,
+    "price": 31000,
+    "url": "img4.jpg"
+  },
+  {
+    "badge": "핫!<br>아이템",
+    "badgeClass": "badge-red",
+    "title": "Gradation knitwear (Free) - for Women",
+    "originalPrice": 53000,
+    "price": 36000,
+    "url": "img5.jpg"
+  },
+  {
+    "badge": "NEW<br>RELEASE",
+    "badgeClass": "badge-orange",
+    "title": "Colored jeans [free] - for Women",
+    "originalPrice": 42000,
+    "price": 35000,
+    "url": "img6.jpg"
+  },
+  {
+    "badge": null,
+    "badgeClass": "",
+    "title": "Flower Pattern Skirt",
+    "originalPrice": 36000,
+    "price": 31000,
+    "url": "img7.png"
+  },
+  {
+    "badge": null,
+    "badgeClass": "",
+    "title": "Colored Stripe Wave Knitwear (free)",
+    "originalPrice": 35000,
+    "price": 23000,
+    "url": "img8.png"
+  },
+  {
+    "badge": null,
+    "badgeClass": "",
+    "title": "Wool checkered school skirt",
+    "originalPrice": 43000,
+    "price": 26000,
+    "url": "img9.jpg"
+  },
+  {
+    "badge": null,
+    "badgeClass": "",
+    "title": "Denim back banding skirt [free]",
+    "originalPrice": 37000,
+    "price": 28000,
+    "url": "img10.png"
+  },
+  {
+    "badge": null,
+    "badgeClass": "",
+    "title": "Amy Checkered Shirt Light Gray - for Women",
+    "originalPrice": 30000,
+    "price": 27000,
+    "url": "img11.jpg"
+  },
+  {
+    "badge": null,
+    "badgeClass": "",
+    "title": "A dot pattern of light jeans",
+    "originalPrice": 52000,
+    "price": 37500,
+    "url": "img12.png"
+  },
+  {
+    "badge": null,
+    "badgeClass": "",
+    "title": "Rainbow chupa striped H-line daily spandex long skirt - for women [free]",
+    "originalPrice": 35000,
+    "price": 23500,
+    "url": "img13.png"
+  },
+  {
+    "badge": null,
+    "badgeClass": "",
+    "title": "Rainbow chupa striped H-line daily spandex long skirt - for women [free]",
+    "originalPrice": 35000,
+    "price": 23500,
+    "url": "img14.png"
+  },
+  {
+    "badge": null,
+    "badgeClass": "",
+    "title": "Casual striped T-shirt - for Women [free]",
+    "originalPrice": 30000,
+    "price": 27000,
+    "url": "img15.png"
+  },
+  {
+    "badge": "MD<br>추천",
+    "badgeClass": "badge-blue",
+    "title": "Striped banding long pants - for Women",
+    "originalPrice": 32000,
+    "price": 20000,
+    "url": "img17.png"
+  },
+  {
+    "badge": null,
+    "badgeClass": "",
+    "title": "Unique Point Handmade Knit(Navy)",
+    "originalPrice": 68000,
+    "price": 51000,
+    "url": "img18.png"
+  },
+  {
+    "badge": null,
+    "badgeClass": "",
+    "title": "Rubber Duck Patterned Bucket Hat",
+    "originalPrice": 12000,
+    "price": 8000,
+    "url": "img19.png"
+  },
+  {
+    "badge": "BEST",
+    "badgeClass": "badge-red",
+    "title": "Ribbon Puff Round T-shirt deep navy & red",
+    "originalPrice": 45000,
+    "price": 36000,
+    "url": "img20.png"
+  },
+  {
+    "badge": null,
+    "badgeClass": "",
+    "title": "Alphabet pattern cotton-printed long-sleeved shirt for Women",
+    "originalPrice": 32000,
+    "price": 26000,
+    "url": "img21.png"
+  },
+  {
+    "badge": null,
+    "badgeClass": "",
+    "title": "Coating Wide Bending Pants",
+    "originalPrice": 35000,
+    "price": 22000,
+    "url": "img22.png"
+  }
+]

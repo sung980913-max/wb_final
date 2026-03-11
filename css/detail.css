@@ -1,0 +1,350 @@
+/* 📌 상세 페이지 전체 컨테이너 (좌우 분할) */
+.detail-main {
+  padding: 60px 20px;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.detail-container {
+  display: flex;
+  justify-content: space-between;
+  gap: 60px;
+  margin-bottom: 80px;
+}
+
+/* 📌 왼쪽: 이미지 영역 */
+.detail-left {
+  width: 50%;
+}
+
+.main-image img {
+  width: 100%;
+  display: block;
+}
+
+/* 📌 오른쪽: 정보 영역 */
+.detail-right {
+  width: 45%;
+  display: flex;
+  flex-direction: column;
+}
+
+.product-header {
+  border-bottom: 1px solid #ddd;
+  padding-bottom: 20px;
+  margin-bottom: 20px;
+}
+
+.detail-title {
+  font-size: 20px;
+  font-weight: 500;
+  margin-top: 0;
+  margin-bottom: 15px;
+  line-height: 1.4;
+}
+
+.detail-price-box {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+.detail-original {
+  text-decoration: line-through;
+  color: #999;
+  font-size: 16px;
+}
+
+.detail-discount {
+  font-size: 22px;
+  font-weight: bold;
+  color: #111;
+}
+
+/* 정보 테이블 */
+.info-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-bottom: 30px;
+  font-size: 13px;
+}
+
+.info-table th {
+  text-align: left;
+  font-weight: normal;
+  color: #666;
+  padding: 10px 0;
+  width: 100px;
+}
+
+.info-table td {
+  color: #333;
+  padding: 10px 0;
+}
+
+/* 옵션 및 수량 조절 박스 */
+.option-box {
+  background-color: #f9f9f9;
+  padding: 20px;
+  margin-bottom: 30px;
+  border: 1px solid #eee;
+}
+
+.option-title {
+  margin-top: 0;
+  font-size: 13px;
+  color: #666;
+  margin-bottom: 15px;
+}
+
+.quantity-controls {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-top: 1px solid #ddd;
+  padding-top: 15px;
+}
+
+.qty-name {
+  font-size: 12px;
+  color: #333;
+  width: 40%;
+}
+
+.qty-btn-group {
+  display: flex;
+  border: 1px solid #ccc;
+  background-color: #fff;
+}
+
+.qty-btn-group button {
+  width: 30px;
+  height: 30px;
+  border: none;
+  background: transparent;
+  cursor: pointer;
+  font-size: 16px;
+}
+
+.qty-btn-group input {
+  width: 40px;
+  height: 28px;
+  border: none;
+  border-left: 1px solid #ccc;
+  border-right: 1px solid #ccc;
+  text-align: center;
+  font-size: 13px;
+  outline: none;
+}
+
+.qty-price {
+  font-weight: bold;
+  font-size: 14px;
+}
+
+/* 총 결제 금액 */
+.total-price-box {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 0;
+  border-top: 2px solid #111;
+  margin-bottom: 30px;
+}
+
+.total-price-box > strong {
+  font-size: 14px;
+}
+
+.total-amount strong {
+  font-size: 24px;
+  color: #111;
+}
+
+.total-amount span {
+  font-size: 13px;
+  color: #666;
+  font-weight: normal;
+}
+
+/* 액션 버튼 (구매, 장바구니) */
+.action-buttons {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.action-buttons button {
+  height: 60px;
+  font-size: 15px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.btn-buy {
+  flex: 1; /* 가로 공간 꽉 채우기 */
+  min-width: 100%; /* 첫 줄에 구매버튼 꽉 차게 */
+  background-color: #111;
+  color: #fff;
+  border: none;
+  margin-bottom: 10px;
+}
+
+.btn-buy:hover { background-color: #333; }
+
+.btn-cart, .btn-wish {
+  flex: 1; /* 둘째 줄 반반 나누기 */
+  background-color: #fff;
+  color: #111;
+  border: 1px solid #ccc;
+}
+
+.btn-cart:hover, .btn-wish:hover { border-color: #111; }
+
+/* 하단 상세 설명 영역 */
+.detail-description {
+  border-top: 1px solid #ddd;
+  padding-top: 60px;
+  text-align: center;
+}
+
+.detail-description h3 {
+  font-size: 18px;
+  margin-bottom: 20px;
+}
+
+/* 📌 메인 이미지 및 돋보기(Zoom) 래퍼 */
+.main-image-wrapper {
+  position: relative;
+  width: 100%;
+  cursor: crosshair; /* 마우스 커서를 십자 모양으로 변경 */
+}
+
+.main-image-wrapper img {
+  width: 100%;
+  display: block;
+}
+
+/* 마우스를 따라다니는 반투명 렌즈 */
+.zoom-lens {
+  position: absolute;
+  border: 1px solid #d4d4d4;
+  width: 200px; /* 렌즈 크기 */
+  height: 200px;
+  background-color: rgba(94, 182, 161, 0.4); /* 첨부 사진처럼 약간 초록/파란빛 띠게 */
+  display: none; /* 평소엔 숨김 */
+}
+
+/* 확대된 이미지가 보여질 결과 창 (오른쪽 정보 영역 위에 뜸) */
+.zoom-result {
+  position: absolute;
+  border: 1px solid #ddd;
+  width: 500px;
+  height: 500px;
+  left: 55%; /* 사진 오른쪽에 배치 */
+  top: 60px;
+  background-color: #fff;
+  background-repeat: no-repeat;
+  display: none; /* 평소엔 숨김 */
+  z-index: 100;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+}
+
+/* 📌 썸네일 리스트 */
+.thumbnail-list {
+  display: flex;
+  gap: 15px;
+  margin-top: 20px;
+  justify-content: center;
+}
+
+.thumb {
+  width: 70px;
+  height: 70px;
+  object-fit: cover;
+  cursor: pointer;
+  border: 1px solid #eee;
+  transition: 0.2s;
+  opacity: 0.6;
+}
+
+.thumb:hover {
+  opacity: 1;
+}
+
+.thumb.active {
+  border: 2px solid #111;
+  opacity: 1;
+}
+
+/* 📌 하단 대형 상세 이미지 영역 */
+.detail-images-container {
+  max-width: 900px; /* 상세 이미지가 너무 퍼지지 않게 폭 고정 */
+  margin: 0 auto;
+}
+
+.detail-images-container img {
+  width: 100%;
+  display: block; /* 이미지들 사이의 빈 틈 제거 */
+}
+
+/* 📌 하단 배송/교환/환불 안내 섹션 */
+.policy-section {
+  max-width: 1200px;
+  margin: 60px auto 40px auto;
+  border-top: 1px solid #111; /* 상단 굵은 기준선 */
+}
+
+/* 탭 모양 디자인 */
+.policy-tab {
+  display: flex;
+  border-bottom: 1px solid #111;
+}
+
+.tab-item.active {
+  padding: 15px 40px;
+  font-size: 13px;
+  font-weight: bold;
+  color: #111;
+  border: 1px solid #111;
+  border-bottom: none; /* 아래쪽 선을 가려서 열린 탭처럼 보이게 */
+  background-color: #fff;
+  position: relative;
+  top: 1px; /* 선을 덮기 위해 살짝 아래로 내림 */
+}
+
+/* 정책 텍스트 내용 레이아웃 */
+.policy-content {
+  padding: 40px 0;
+}
+
+.policy-row {
+  display: flex;
+  border-bottom: 1px solid #eee; /* 각 항목 사이의 옅은 회색 선 */
+  padding: 30px 0;
+}
+
+.policy-row:last-child {
+  border-bottom: none; /* 마지막 줄은 선 없앰 */
+}
+
+.policy-title {
+  width: 250px;
+  font-size: 14px;
+  font-weight: bold;
+  color: #555;
+  letter-spacing: 1px;
+  flex-shrink: 0;
+}
+
+.policy-desc {
+  flex-grow: 1;
+  font-size: 12px;
+  color: #666;
+  line-height: 1.8;
+}
+
+.policy-desc strong {
+  color: #333;
+}
